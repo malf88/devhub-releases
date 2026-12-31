@@ -25,6 +25,7 @@ DEVHUB_PROJECTS_DIR="$HOME/dev" devhub
 - Linux x86_64 com glibc 2.35 ou mais nova (Ubuntu 22.04 ou posterior).
 - `git` (2.41 ou mais novo para trocar de branch), `ssh` e `timeout`.
 - Opcionais: `docker` e as CLIs de IA `claude`, `kiro-cli`, `agy`, `codex` e `dsh`.
+- Para finalizar branch com o DeepSeek Harness (`dsh`): `bubblewrap`, em `/usr/bin/bwrap` (no Ubuntu e no Debian, `sudo apt install bubblewrap`).
 
 ## Atenção
 
